@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "SolidWorks To URDF"
-#define MyAppVersion "2018 v1.6"
+#define MyAppVersion "2024 v1.7"
 #define MyAppPublisher "Stephen Brawner"
 #define MyAppURL "http://wiki.ros.org/sw_urdf_exporter"
 
